@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+shopwave/backend/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+shopwave/backend/.env
+
+# Local MongoDB data
+shopwave/backend/.mongodb-data/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archives
+*.zip
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
